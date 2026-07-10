@@ -6,6 +6,10 @@
 
 This repository collects short defensive security notes from my learning and project work. The goal is to show how I think through security topics, not just list tools.
 
+## Screenshot
+
+![Security Research Notes topic preview](docs/screenshots/report-preview.png)
+
 ## Why This Repo Exists
 
 Employers often want to see evidence of consistent learning. These notes are written to be useful for junior SOC, cyber security analyst, vulnerability management, cloud security, and application security roles.
