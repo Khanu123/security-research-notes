@@ -6,11 +6,11 @@ This project is designed to show readiness for **Junior SOC / Cyber Security Ana
 
 ## Skills demonstrated
 
-OWASP Top 10, phishing analysis, Windows event logs, Sigma/YARA basics, cloud IAM risk, vulnerability management
+OWASP Top 10, phishing analysis, Windows event logs, Sigma/YARA basics, cloud IAM risk, vulnerability management, KQL/SPL reasoning, incident communication
 
 ## Best evidence to review
 
-Screenshot preview, structured notes, learning roadmap, defensive investigation checklists
+Four dated case studies with queries, evidence reviewed, analyst decisions, false-positive reasoning, communication examples, and automated repository validation
 
 ## Why it is relevant
 

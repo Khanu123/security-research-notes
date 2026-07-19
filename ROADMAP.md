@@ -2,10 +2,10 @@
 
 ## Planned Notes
 
-- [ ] Microsoft Sentinel alert triage basics.
+- [x] Microsoft Sentinel alert triage case study.
 - [ ] Simple Sigma detection example with test logs.
 - [ ] Safe malware triage workflow overview.
-- [ ] Security report writing examples.
+- [x] Security incident communication examples.
 - [ ] CloudTrail event review checklist.
 
 ## Maintenance Approach
