@@ -1,6 +1,5 @@
 ﻿# Security Research Notes
 
-![Focus](https://img.shields.io/badge/Focus-Defensive%20Security-blue)
 ![Level](https://img.shields.io/badge/Level-Junior%20SOC%20%2F%20Cyber%20Analyst-green)
 ![Status](https://img.shields.io/badge/Status-Active%20Learning-brightgreen)
 
@@ -10,19 +9,17 @@ This repository collects short defensive security notes from my learning and pro
 
 ![Security Research Notes topic preview](docs/screenshots/report-preview.png)
 
-## Employer Review
+## At a glance
 
 | Area | Evidence |
 | --- | --- |
-| Target role | Junior SOC / Cyber Security Analyst |
 | Strongest proof | Defensive research notes, analyst checklists, roadmap, screenshot preview |
 | Start here | [notes/](notes/) |
-| Deeper review | [docs/employer-review.md](docs/employer-review.md) |
 | Roadmap | [docs/roadmap.md](docs/roadmap.md) |
 
 ## Why This Repo Exists
 
-Employers often want to see evidence of consistent learning. These notes are written to be useful for junior SOC, cyber security analyst, vulnerability management, cloud security, and application security roles.
+These notes record what I learn as I go. They cover topics relevant to junior SOC, cyber security analyst, vulnerability management, cloud security, and application security roles.
 
 Each note focuses on:
 
